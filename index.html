@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PAGE</title>
+  <script>
+    window.onload = function () {
+      let tryb = document.getElementById("try");
+      tryb.onclick = function () {
+        alert("No non puoi provare di nuovo :P");
+      };
+      let close = document.getElementById("close");
+      close.onclick = function () {
+        let everything = document.getElementById("main");
+        everything.style.display = "none";
+      }
+    };
+  </script>
+  <style>
+    body,
+    html {
+      background-color: navy;
+      height: 100%;
+      width: 100%;
+    }
+
+    body {
+      display: flex;
+      align-items: center;
+    }
+
+    main {
+      display: block;
+      background-color: lightblue;
+      width: 390px;
+      max-width: 100% height: auto;
+      margin-left: auto;
+      margin-right: auto;
+      border: 3px outset #bfefff;
+      display: flex;
+      align-items: flex-start;
+      flex-flow: column;
+    }
+
+    div#header {
+      margin-top: 0;
+      width: 100%;
+      height: 10%;
+      background-color: darkcyan;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    h1 {
+      font-size: 15px;
+      margin: 5px;
+      font-weight: bold;
+    }
+
+    p {
+      margin: 10px;
+    }
+
+    img#close {
+      width: 15px;
+      background-color: gray;
+      border: 2px outset darkgray;
+      margin-right: 2px;
+    }
+
+    img#close:hover {
+      border: 2px inset darkgray;
+    }
+
+    div#try {
+      padding: 5px;
+      background-color: lightblue;
+      border: 3px outset #bfefff;
+      align-self: center;
+      margin-top: 15px;
+      margin-bottom: 15px;
+    }
+
+    div#try:hover {
+      border: 3px inset #bfefff;
+    }
+  </style>
+</head>
+
+<body>
+  <main id="main">
+    <div id="header">
+      <h1>Page access: denied</h1>
+      <img id="close" src="https://www.svgrepo.com/show/499592/close-x.svg" alt="">
+    </div>
+    <p>You have been denied access to the page. Press the button below to try again.</p>
+    <div id="try"><span>Try again</span></div>
+  </main>
+</body>
+
+</html>
